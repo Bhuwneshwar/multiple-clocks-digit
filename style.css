@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+}
+.clocks {
+    display: grid;
+    grid-template-columns: repeat(19, 30px);
+}
+.clock {
+    border: 1px solid black;
+    border-radius: 50%;
+    height: 30px;
+    width: 30px;
+    box-shadow: 2px 2px 5px;
+    position: relative;
+}
+.selected {
+    background: yellow;
+}
+
+.hand {
+    position: absolute;
+    width: 51%;
+    height: 2px;
+    background: white;
+    top: 50%;
+    transform-origin: 100%;
+    transform: rotate(300deg);
+    transition: transform 10s linear;
+}
+.hour {
+    height: 4px;
+    background: black;
+}
+
+.minute {
+    height: 4px;
+    background: black;
+    /* transform: rotate(270deg); */
+}
+
+.center {
+    width: 5px;
+    height: 5px;
+    background: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.range {
+    width: 100%;
+    margin: 2rem;
+}
